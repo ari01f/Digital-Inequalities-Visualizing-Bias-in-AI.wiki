@@ -41,3 +41,12 @@ _A Man (Corpus: The Humans) Adversarially Evolved Hallucination, 2017_
 <img width="241" height="159" alt="image" src="https://github.com/user-attachments/assets/508c7fe8-6479-46e6-9fba-204d7b855c88" />
 _Selection of images from datasets relating to “Rainbow (Corpus: Omens and Portents)”_
 
+### Us, aggregated, Mimi Onouha (2017-2019)
+Us, Aggregated è un progetto multimediale realizzato tra il 2017 e il 2019, che indaga come gli algoritmi di riconoscimento delle immagini influenzino la percezione di noi stessi e della comunità a cui apparteniamo. L’artista ha utilizzato il motore di ricerca visiva di Google per analizzare fotografie della sua famiglia e della comunità afroamericana, mettendo in luce come i sistemi automatizzati categorizzino le persone in base a somiglianze visive. Durante il progetto, Onuoha ha iniziato caricando immagini personali per osservare le categorie assegnate dall’algoritmo, per poi estendere l’indagine prima alla propria famiglia e successivamente all’intera comunità, rivelando stereotipi impliciti e dinamiche di classificazione che influenzano la percezione dell’identità e dell’appartenenza.
+<img width="286" height="178" alt="image" src="https://github.com/user-attachments/assets/75dc0c7c-82ad-44ef-8b2c-b57a2e9e54ff" />
+### Gender shades
+### From Apple to Anomaly
+### How Ai reduce the world to stereotypes
+### Kate Crawford, Trevor Panglen - Training Humans
+### Cyberfeminism index- Mindy Seu
+
