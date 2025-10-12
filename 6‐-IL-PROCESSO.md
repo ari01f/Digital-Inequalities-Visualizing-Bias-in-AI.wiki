@@ -77,6 +77,13 @@ Il progetto ha avuto un impatto significativo nel dibattito pubblico e accademic
 </p>
 
 ### From Apple to Anomaly
+From Apple to Anomaly è un progetto di Trevor Paglen che mette in discussione il modo in cui le intelligenze artificiali imparano a vedere il mondo. L’artista parte da oltre 30.000 immagini di ImageNet, uno dei dataset più usati per addestrare i sistemi di riconoscimento visivo, e le trasforma in una grande installazione che svela quanto siano fragili e distorte le categorie con cui le macchine classificano la realtà. Tra le etichette assegnate alle persone compaiono parole come “loser”, “junkie”, “jezebel” o “bad person” — esempi di giudizi morali, razzisti e sessisti nascosti dentro un sistema che dovrebbe essere “oggettivo”. Paglen mostra così come, dietro l’apparente neutralità degli algoritmi, si nascondano pregiudizi e visioni del mondo che riflettono profondamente la nostra società.
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/81bfef6c-8d2f-47cd-be37-3aff5c6debb4" width="286" height="178"/>
+  <br>
+  <em> Trevor Paglen, 2019. Installation view, Barbican Centre, London.
+</em>
+</p>
 ### How Ai reduce the world to stereotypes
 ### Kate Crawford, Trevor Panglen - Training Humans
 ### Cyberfeminism index- Mindy Seu
