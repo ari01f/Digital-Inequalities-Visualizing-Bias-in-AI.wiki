@@ -84,7 +84,18 @@ From Apple to Anomaly è un progetto di Trevor Paglen che mette in discussione i
   <em> Trevor Paglen, 2019. Installation view, Barbican Centre, London.
 </em>
 </p>
-### How Ai reduce the world to stereotypes
+
+### Daydreams - [MARY FLANAGAN](https://maryflanagan.com/)
+Daydreams è un progetto di Grace:AI, un’intelligenza artificiale addestrata su decine di migliaia di opere di artiste donne provenienti da tutto il mondo. L’AI genera immagini di nuvole basandosi esclusivamente sulle opere del dataset, riproducendo forme, colori e stili presenti nei dipinti originali. Ogni immagine è unica e mostra chiaramente come i dati di addestramento influenzino la percezione e la produzione visiva dell’AI.
+Il progetto mette in luce le disparità di genere nell’arte: il dataset riflette la selezione storica e culturale delle artiste, mostrando come anche sistemi apparentemente neutrali incorporino pregiudizi e scelte culturali. Daydreams segue la fase iniziale Origin Story, in cui l’AI ha reinterpretato il mostro di Mary Shelley attraverso migliaia di immagini, producendo stampe originali su alluminio.
+
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/9750f6f4-cf80-4f4c-84c1-72e0633c0c4f" width="286" height="178"/>
+  <br>
+  <em>Screen recording del processo di addestramento di Grace:AI
+</em>
+</p>
+
 ### Kate Crawford, Trevor Panglen - Training Humans
 ### Cyberfeminism index- Mindy Seu
 
