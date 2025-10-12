@@ -70,9 +70,9 @@ Attraverso un’analisi sistematica, Buolamwini ha dimostrato che questi algorit
 Il progetto ha avuto un impatto significativo nel dibattito pubblico e accademico, portando alcune aziende a rivedere i propri modelli di riconoscimento facciale e ad avviare politiche più trasparenti sulla raccolta dei dati.
 
 <p align="left">
-  <img src="![maxresdefault](https://github.com/user-attachments/assets/ce932472-26b6-4428-b3a4-9b5f68aaff25)" width="286" height="178"/>
+  <img src="https://github.com/user-attachments/assets/ce932472-26b6-4428-b3a4-9b5f68aaff25" width="286" height="178"/>
   <br>
-  <em>Us, Aggregated, Mimi Onuoha, 2017-2019
+  <em>Gender shades
 </em>
 </p>
 
