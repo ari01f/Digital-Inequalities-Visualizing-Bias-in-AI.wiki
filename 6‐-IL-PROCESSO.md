@@ -76,7 +76,7 @@ Il progetto ha avuto un impatto significativo nel dibattito pubblico e accademic
 </p>
 
 ### From Apple to Anomaly
-From Apple to Anomaly è un progetto di Trevor Paglen che mette in discussione il modo in cui le intelligenze artificiali imparano a vedere il mondo. L’artista parte da oltre 30.000 immagini di ImageNet, uno dei dataset più usati per addestrare i sistemi di riconoscimento visivo, e le trasforma in una grande installazione che svela quanto siano fragili e distorte le categorie con cui le macchine classificano la realtà. Tra le etichette assegnate alle persone compaiono parole come “loser”, “junkie”, “jezebel” o “bad person” — esempi di giudizi morali, razzisti e sessisti nascosti dentro un sistema che dovrebbe essere “oggettivo”. Paglen mostra così come, dietro l’apparente neutralità degli algoritmi, si nascondano pregiudizi e visioni del mondo che riflettono profondamente la nostra società.
+From Apple to Anomaly è un progetto di Trevor Paglen che mette in discussione il modo in cui le intelligenze artificiali imparano a vedere il mondo. L’artista parte da oltre 30.000 immagini di ImageNet, uno dei dataset più usati per addestrare i sistemi di riconoscimento visivo, e le trasforma in una grande installazione che svela quanto siano fragili e distorte le categorie con cui le macchine classificano la realtà. Tra i tag assegnati alle persone compaiono parole come “loser”, “junkie”, “jezebel” o “bad person”, esempi di giudizi morali, razzisti e sessisti nascosti dentro un sistema che dovrebbe essere oggettivo ma che in realtà risulta fortemente giudicante.
 <p align="left">
   <img src="https://github.com/user-attachments/assets/81bfef6c-8d2f-47cd-be37-3aff5c6debb4" width="286" height="178"/>
   <br>
@@ -86,7 +86,7 @@ From Apple to Anomaly è un progetto di Trevor Paglen che mette in discussione i
 
 ### Daydreams - [MARY FLANAGAN](https://maryflanagan.com/)
 Daydreams è un progetto di Grace:AI, un’intelligenza artificiale addestrata su decine di migliaia di opere di artiste donne provenienti da tutto il mondo. L’AI genera immagini di nuvole basandosi esclusivamente sulle opere del dataset, riproducendo forme, colori e stili presenti nei dipinti originali. Ogni immagine è unica e mostra chiaramente come i dati di addestramento influenzino la percezione e la produzione visiva dell’AI.
-Il progetto mette in luce le disparità di genere nell’arte: il dataset riflette la selezione storica e culturale delle artiste, mostrando come anche sistemi apparentemente neutrali incorporino pregiudizi e scelte culturali. Daydreams segue la fase iniziale Origin Story, in cui l’AI ha reinterpretato il mostro di Mary Shelley attraverso migliaia di immagini, producendo stampe originali su alluminio.
+Il progetto mette in luce le disparità di genere nell’arte: il dataset riflette la selezione storica e culturale delle artiste, mostrando come anche sistemi apparentemente neutrali incorporino pregiudizi e scelte culturali.
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/9750f6f4-cf80-4f4c-84c1-72e0633c0c4f" width="286" height="178"/>
