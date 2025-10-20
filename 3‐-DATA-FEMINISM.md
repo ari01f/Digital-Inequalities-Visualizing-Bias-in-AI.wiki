@@ -13,6 +13,7 @@ Catherine D’Ignazio e Lauren Klein – Data Feminism
 * embrace pluralism
 * consider context
 * make labor visible
+
 Testi: 
 Catherine D’Ignazio e Lauren Klein – Data Feminism
 
