@@ -8,10 +8,9 @@ concetti centrali: bias, trasparenza, storicità dei dati, gender gap, image rec
 Curata da Bob Bicknell-Knight  
 Opere di: Zach Blas, Joy Buolamwini, Bob Bicknell-Knight, Jacob Ciocci, Ami Clarke, Heather Dewey-Hagborg, Stephanie Dinkins, Ben Grosser, Joel Holmberg, Esther Hovers, Claire Jervert, JODI e Lynn Hershman Leeson
 
-Algorithmic Bias è una mostra che indaga i sistemi e le strutture incorporate all’interno di Internet, molte delle quali sono state, e continuano a essere, sviluppate con un pregiudizio intrinseco. Al centro vi sono gli algoritmi e il modo in cui essi perpetuano bias sociali legati a razza, genere, sessualità ed etnia.
+Algorithmic Bias è una mostra che riflette sui sistemi e le strutture incorporate all’interno di Internet, molte delle quali sono state sviluppate con un forte pregiudizio intrinseco. Al centro della narrazione ci sono gli algoritmi e il modo in cui essi enfatizzano bias sociali legati a razza, genere, sessualità ed etnia.
 
-Attraverso video, installazioni e sculture, le opere degli artisti coinvolti mettono in luce le regole invisibili che governano la nostra società e che controllano le nostre vite, online ed offline.
-
+Attraverso video, installazioni e sculture, gli artisti coinvolti mettono in luce i pregiudizi che governano la nostra società e che controllano le nostre vite, online ed offline.
 I lavori esplorano temi legati al contesto urbano contemporaneo: dall’architettura ostile, percepita sia come strumento di controllo repressivo sia come garanzia di sicurezza; alla sorveglianza algoritmica; fino alla manodopera invisibile di milioni di persone sottopagate che alimentano, attraverso l’annotazione di dati e immagini, il funzionamento dei sistemi di controllo.
 
 <p align="left">
