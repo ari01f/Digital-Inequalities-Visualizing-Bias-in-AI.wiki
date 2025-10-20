@@ -6,13 +6,13 @@ Testi
 Catherine D’Ignazio e Lauren Klein – Data Feminism
 
 ## 3.2. I principi del datafeminism
-examine power
-challenge power
-Elevate emotion and embodiement
-Rethink binaries and hirarchies
-embrace pluralism
-consider context
-make labor visible
+* examine power
+* challenge power
+* Elevate emotion and embodiement
+* Rethink binaries and hirarchies
+* embrace pluralism
+* consider context
+* make labor visible
 Testi: 
 Catherine D’Ignazio e Lauren Klein – Data Feminism
 
