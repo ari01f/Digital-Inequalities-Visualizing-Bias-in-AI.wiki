@@ -3,6 +3,8 @@ intro al capitolo
 ## 2.1. Critica femminista intersezionale e tecnologia
 Come applicare la teoria femminista intersezionale alla tecnologia digitale; critica ai rapporti di potere incorporati nei media e negli algoritmi.
 
+Ripensare alla tecnologia attraverso un approccio femminista intersezionale significa comprendere che ogni dispositivo, algoritmo, interfaccia o piattaforma è il risultato di rapporti sociali di potere. Anche se lo scopo iniziale della creazione di Internet è stato di rendere la comunicazione più accessibile e veloce possibile, in realtà risulta essere un ambiente che in qualche modo promuove in un ciclo vizioso immaginari che rispecchiano le disuguaglianze di genere, razza, etnia e orientamento sessuale. Guardare in maniera critica la tecnologia significa interrogarsi e chiedersi chi è escluso, chi è esposto, chi è rappresentato, chi rimane invece invisibile? Un esempio sono gli algoritmi che guidano tutta la gestione dei contenuti online, cosa viene promosso o cosa invece rimane in secondo piano, anche qui non sono elementi oggettivi, ma di fatto sono alimentati da dati che sono stati scritti da persone, con delle credenze, valori e obiettivi e proprio per la loro natura rifletteranno queste opinioni.  
+
 Autori e.testi da citare:
 Smagliature digitali, Cossutta,Greco,Mainardi,Voli
 Tecnologie del dominio, Ippolita
