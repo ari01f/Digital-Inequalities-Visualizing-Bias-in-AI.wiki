@@ -8,8 +8,10 @@ Testi
 Catherine D’Ignazio e Lauren Klein – Data Feminism
 
 
-Il datafeminism è un approccio alternativo alla data science che mostra come i dati non siano informazioni neutrali e oggettive, ma siano in effetti una rappresentazione limitata della realtà; i dati sono informazioni che provengono da una elaborazione realizzata sempre da qualcuno, con uno scopo e un obiettivo, e questa modalità rappresenta sempre una parziale visione della realtà. Il data feminism analizza questo: quali sono le dinamiche di potere che caratterizzano la raccolta, l'elaborazione, la rappresentazione e visualizzazione dei dati.
-Oltre a questo il datafeminism adotta un approccio intersezionale, analizza quali sono le categorie sociali più emarginate indagando genere, se
+Il data feminism, termine introdotto dalle ricercatrici D'Ignazio e Klein, è un approccio alternativo alla data science che mette in discussione l’idea che i dati siano neutrali o oggettivi. In verità, i dati rappresentano solo una parte della realtà: sono il risultato di scelte fatte da persone, con precisi scopi e obiettivi. Ogni processo di raccolta, elaborazione e visualizzazione dei dati riflette quindi una prospettiva parziale del mondo.
+Il data feminism si concentra proprio su questo: analizza le dinamiche di potere che influenzano come i dati vengono prodotti, interpretati e presentati. Inoltre, non si limita a considerare le questioni di genere, ma prende in esame anche altri fattori come classe sociale, orientamento sessuale, età e abilità. Questi elementi, spesso sovrapposti tra loro, possono contribuire a rafforzare situazioni di emarginazione o, al contrario, di sorveglianza e controllo.
+
+
 
 ## 3.2. I principi del datafeminism
 * examine power
