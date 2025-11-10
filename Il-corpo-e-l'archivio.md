@@ -14,16 +14,11 @@ Un esempio emblematico è Cesare Lombroso, che a differenza di Galton si concent
 
 Galton, invece, utilizzava la fotografia in maniera differente. Oltre a studiare l’ereditarietà e il cosiddetto “miglioramento razziale”, egli era interessato all’idea di individuare un “tipo medio” di individuo o criminale attraverso la media statistica dei tratti somatici (Francis Galton, 1879). È particolarmente noto per la tecnica dei ritratti compositi (composite portraits), descritta in Inquiries into Human Faculty e in Generic Images. Questa tecnica consisteva nell’esporre su una stessa lastra fotografica più ritratti individuali, ognuno per una frazione di tempo proporzionale al numero totale di immagini. In questo modo, i tratti distintivi di ciascun individuo si dissolvono, mentre emergono i tratti comuni, considerati rappresentativi del “tipo medio”. Come sosteneva Galton in Generic Images, «I volti individuali sono sufficientemente diversi, e quando li si combina, le peculiarità individuali spariscono e quanto rimane è solo la comune umanità di tipo inferiore» (Francis Galton, 1879). L’obiettivo era produrre immagini che sintetizzassero la media estetica di un gruppo, concepita come rappresentazione legittima e scientifica della popolazione.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/97531bf0-df65-4e9e-8c34-e53ab44f737e" width="400" />
+  <img src="https://github.com/user-attachments/assets/20b82c00-b947-44a4-b4bf-e1d58373723d" width="400" />
   <br>
-  <em>Didascalia qui</em>
+Esempio di ritratto composito di una famiglia 1882. <br>Fonte Collezione Galton, University College di Londra
 </p>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/6935f254-ffa1-4272-8f34-ae688a82eae3" width="400" />
-  <br>
-  <em>Didascalia qui</em>
-</p>
 
 
 
