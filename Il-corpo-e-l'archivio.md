@@ -18,6 +18,13 @@ Galton, invece, utilizzava la fotografia in maniera differente. Oltre a studiare
   <em>Didascalia qui</em>
 </p>
 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/2542ed80-0ee6-45b7-aa5a-f70348b41150" width="400"/>
+<br>
+<em> L'uomo delinquente, 1897 "Tipi di omicida"</em>
+</p>
+
+
 
 
 
