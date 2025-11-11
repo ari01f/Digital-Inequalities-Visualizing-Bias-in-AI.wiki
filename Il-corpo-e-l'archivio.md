@@ -37,3 +37,6 @@ Uno degli esempi più celebri di utilizzo del morphing è la copertina del Time 
 The New Face of America, autunno 1993.
 </p>
 
+# Dal morphing alla face detection: Paul Ekman e le emozioni codificate
+
+
