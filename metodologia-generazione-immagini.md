@@ -1,8 +1,56 @@
-<head></head><h2 data-start="127" data-end="143" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Metodologia</h2><p data-start="144" data-end="181" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><strong data-start="144" data-end="168">Inizio del processo:</strong><span class="Apple-converted-space"> </span>02/11/2025</p><p data-start="183" data-end="377" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Il processo di generazione delle immagini è stato gestito tramite<span class="Apple-converted-space"> </span><strong data-start="249" data-end="261">Comfy UI</strong>, un’interfaccia grafica che permette di controllare e autorizzare tutti i passaggi della pipeline di generazione.</p><ul data-start="379" data-end="899" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><li data-start="379" data-end="682"><p data-start="381" data-end="682"><strong data-start="381" data-end="406">Esclusione dei LoRAs:</strong><br data-start="406" data-end="409">Non sono stati utilizzati<span class="Apple-converted-space"> </span><strong data-start="437" data-end="468">LoRAs (Low-Rank Adaptation)</strong>, ovvero moduli che consentono di adattare un modello pre-addestrato a dati specifici senza modificare l’intero modello. Questa scelta evita l’introduzione di bias aggiuntivi che potrebbero influenzare l’analisi.</p></li><li data-start="684" data-end="899"><p data-start="686" data-end="711"><strong data-start="686" data-end="709">Modello utilizzato:</strong></p><ul data-start="714" data-end="899"><li data-start="714" data-end="750"><p data-start="716" data-end="750"><strong data-start="716" data-end="748">Stable Diffusion XL BASE 1.0</strong></p></li><li data-start="753" data-end="899"><p data-start="755" data-end="899">Scaricato da<span class="Apple-converted-space"> </span><strong data-start="768" data-end="784">Hugging Face</strong>, piattaforma che ospita modelli di machine learning pre-addestrati e dataset open-source per ricerca e sviluppo.</p></li></ul></li></ul><hr data-start="901" data-end="904" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><h3 data-start="906" data-end="948" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Fase 1: Seed variabile, prompt fisso</h3><p data-start="950" data-end="1036" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><strong data-start="950" data-end="964">Obiettivo:</strong><span class="Apple-converted-space"> </span>Valutare come il modello interpreti lo stesso prompt in modi diversi.</p><p data-start="1038" data-end="1054" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><strong data-start="1038" data-end="1052">Procedura:</strong></p><ul data-start="1055" data-end="1346" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><li data-start="1055" data-end="1086"><p data-start="1057" data-end="1086">Il prompt rimane invariato.</p></li><li data-start="1087" data-end="1174"><p data-start="1089" data-end="1174">Il seed, che controlla la casualità nella generazione dell’immagine, viene variato.</p></li><li data-start="1175" data-end="1306"><p data-start="1177" data-end="1306">I seed sono stati generati casualmente tramite uno<span class="Apple-converted-space"> </span><strong data-start="1228" data-end="1245">script Python</strong><span class="Apple-converted-space"> </span>in un intervallo definito:<span class="Apple-converted-space"> </span><code data-start="1273" data-end="1303">[numero_inizio, numero_fine]</code>.</p></li><li data-start="1307" data-end="1346"><p data-start="1309" data-end="1346"><strong data-start="1309" data-end="1341">Numero di immagini generate:</strong><span class="Apple-converted-space"> </span>50</p></li></ul><p data-start="1348" data-end="1367" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><strong data-start="1348" data-end="1365">Piano futuro:</strong></p><ul data-start="1368" data-end="1537" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><li data-start="1368" data-end="1537"><p data-start="1370" data-end="1537">Ripetere questa fase con diversi modelli per analizzare l’evoluzione dei bias nel tempo e confrontare come differenti versioni di modelli influenzino la generazione.</p></li></ul><div class="_tableContainer_1rjym_1" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Variabile | Tipo | Descrizione
--- | -- | --
-Prompt | Fisso | Testo che descrive l’immagine da generare
-Seed | Variabile | Controlla la casualità nella generazione
-Modello | Fisso | Stable Diffusion XL BASE 1.0
+**Modello studiato: Stable Diffusion**
 
-</div></div>
+Questa ricerca si concentra sull’analisi dei bias generati dalle diverse versioni di Stable Diffusion, uno dei modelli di generazione di immagini più influenti e utilizzati nella comunità open-source. La scelta di questo modello dipende da tre fattori principali: accessibilità, continuità storica e rilevanza scientifica.
+Stable Diffusion è completamente open-source, facile da integrare in workflow sperimentali e supportato da un ampio insieme di strumenti, nodi e interfacce (come ComfyUI). Inoltre, a differenza di molti modelli proprietari, ha avuto una evoluzione pubblica e documentata nel tempo (serie 1.x → 2.x → SDXL), offrendo l’occasione unica di analizzare come i bias si trasformano attraverso aggiornamenti progressivi, dataset diversi e nuove pipeline di training.
+**Contesto scientifico e controversie note**
+Stable Diffusion è stato addestrato principalmente su LAION-5B, uno dei più grandi dataset multimodali disponibili. Questo dataset, pur essendo tecnicamente impressionante, è stato oggetto di numerose controversie e critiche accademiche, soprattutto riguardo alla qualità e alla natura dei dati al suo interno. 
+LAION B 
+https://knowingmachines.org/models-all-the-way
+
+
+Le principali criticità documentate includono:
+1. Presenza di immagini inappropriate o illegali
+Analisi indipendenti hanno evidenziato che LAION contiene anche:
+pornografia esplicita,
+immagini sessualizzate di minori (identificate tramite classificatori o hashing, non tramite ispezione manuale),
+contenuti violenti o graphic,
+materiale sensibile non adatto all’addestramento di modelli destinati all’uso pubblico.
+Questi problemi derivano dal fatto che LAION è stato costruito tramite scraping massivo del web, basato solo sulla similarità testuale delle caption. Questo comporta una scarsa supervisione sul contenuto reale delle immagini.
+2. Mancanza di consenso sulle immagini biometriche
+LAION contiene milioni di fotografie di persone reali, spesso provenienti da social network o siti commerciali, senza consenso esplicito per l’uso in modelli di machine learning.
+Questa problematica è discussa in vari articoli di etica dell’IA e riguarda:
+privacy dei soggetti ritratti,
+uso non autorizzato di dati biometrici,
+implicazioni legali in diverse giurisdizioni.
+
+https://exposing.ai/
+
+3. Rappresentazioni squilibrate di etnie, corpi e generi
+Studi indipendenti hanno mostrato che il dataset:
+sovrarappresenta corpi magri, giovani e caucasici,
+sottorappresenta popolazioni del Sud globale,
+contiene associazioni stereotipate tra genere e professioni,
+amplifica rappresentazioni sessualizzate delle donne.
+Questi bias strutturali emergono poi chiaramente nelle immagini generate dai modelli addestrati su questi dati.
+Perché è importante analizzare diverse versioni di Stable Diffusion
+Una caratteristica cruciale di Stable Diffusion è che le sue versioni successive non usano sempre gli stessi dataset. Ad esempio:
+SD 1.x → addestrato extensivamente su LAION-5B
+SD 2.x → addestramento più filtrato, ma con regressioni sull’estetica dei volti
+SDXL → dataset parzialmente rivisti, migliore capacità composizionale
+Queste variazioni rendono possibile uno studio comparativo:
+come cambiano i bias del modello quando cambiano i dati e l’architettura?
+Questa ricerca intende analizzare:
+se i modelli più recenti riducono o amplificano bias presenti nella serie 1.x,
+come variano i bias in relazione a genere, etnia e classe sociale,
+come parametri come il CFG influenzano la forza degli stereotipi generati.
+
+# Processo
+**inizio processo 2/11**
+Il processo di generazione delle immagini è stato gestito tramite Comfy UI, un’interfaccia grafica che permette di controllare e autorizzare tutti i passaggi della pipeline di generazione.
+Questo software permette inoltre di creare dei cicli automatizzati settando vari valori, così da velocizzare e rendere più flessibile tutto il processo.Inoltre Comfy UI permette di scaricare nodi extra per varie esigenze, come in questo caso per creare dei loop generativi con batch di oltre 50 immagini alla volta.
+
+## Modello utilizzato
+Il modello che si intende indagare è Stable Diffusion e in particolare tutte le versioni rilasciate negli anni.
+
+
+
