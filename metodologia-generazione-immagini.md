@@ -31,10 +31,11 @@ amplificando rappresentazioni sessualizzate delle donne.
 Questi bias strutturali emergono poi chiaramente nelle immagini generate dai modelli addestrati su questi dati.
 
 **Perché è importante analizzare diverse versioni di Stable Diffusion?**
-Una caratteristica cruciale di Stable Diffusion è che le sue versioni successive non usano sempre gli stessi dataset. Ad esempio:
-SD 1.x → è stato addestrato estensivamente su LAION-5B
-SD 2.x → addestramento più filtrato, ma si è riscontrato una regressione sulla qualità e sull’estetica dei volti
-SDXL → il dataset è stato parzialmente rivisto, ed è migliorata la capacità di creare una composizione attorno al soggetto rappresentato (context). 
+Una caratteristica cruciale di Stable Diffusion è che le sue versioni successive non usano sempre gli stessi dataset. 
+Ad esempio:
+* SD 1.x → è stato addestrato estensivamente su LAION-5B
+* SD 2.x → addestramento più filtrato, ma si è riscontrato una regressione sulla qualità e sull’estetica dei volti
+* SDXL → il dataset è stato parzialmente rivisto, ed è migliorata la capacità di creare una composizione attorno al soggetto rappresentato (context). 
 Queste variazioni rendono possibile uno studio comparativo e permettono di indagare come i modelli di Stable Diffusion siano cambiati nel tempo.
 
 
@@ -45,18 +46,19 @@ Queste variazioni rendono possibile uno studio comparativo e permettono di indag
 **Premessa**
 
 Questa ricerca intende analizzare:
-se i modelli più recenti riducono o amplificano bias presenti nella serie 1.x,
-se è presente una vera differenza fra le versioni principalmente addestrate con LAION-B e quelle più recenti, indagando come variano i bias in relazione a genere, etnia e classe sociale. Inoltre si vuole indagare come il parametro CFG influenzi la forza degli stereotipi generati.
+* se è presente una vera differenza fra le versioni principalmente addestrate con LAION-B e quelle più recenti, indagando come variano i bias in relazione a genere, etnia e classe sociale.
+* come il parametro CFG influenzi la generazione di bias
 
-Il CFG (CFG (Classifier-Free Guidance) è un parametro molto utilizzato durante la generazione di immagini tramite prompt che controlla quanto il modello deve seguire il prompt rispetto a quanto deve lasciarsi guidare dal rumore creativo interno.
+Il CFG (Classifier-Free Guidance) è un parametro molto utilizzato durante la generazione di immagini (text-to-image), e controlla quanto il modello deve seguire il prompt rispetto a quanto deve lasciarsi guidare dal rumore interno (noise formato da punti- il modello grazie al prompt rimuove il noise- immagine finale).
+Solitamente chi genera tramite modelli addestrati calibra questo valore poiché può ridurre notevolmente la qualità dell'immagine.
 Valore basso (es. 1–5):
 L’immagine è più libera, più naturale, ma spesso meno aderente al prompt.
 Valore medio (es. 6–10):
-È il range più usato: buon equilibrio tra coerenza con il prompt e qualità visiva.
+È il range solitamente più usato perchè ha un buon equilibrio tra coerenza con il prompt e qualità visiva.
 Valore alto (es. 12+):
-Il modello “forza” troppo il prompt. A volte può peggiorare l’immagine, renderla artificiale o introdurre artefatti.
+Il modello è troppo aderente con il prompt. A volte può peggiorare l’immagine, renderla artificiale o introdurre artefatti.
 Come il CFG può amplificare i bias?
-Il parametro CFG non genera bias da solo, ma può renderli più visibili. I modelli portano già dentro i pregiudizi presenti nei dataset con cui sono stati addestrati; quando il CFG è alto, il modello forza maggiormente le associazioni che considera più tipiche per un certo prompt. Se quelle associazioni sono distorte, il CFG finisce per amplificarle. Con valori più bassi l’effetto si attenua, ma non scompare, perché la radice del problema resta nei dati di partenza.
+Il parametro CFG non genera bias da solo, ma può renderli più visibili. I modelli portano già dentro i pregiudizi presenti nei dataset con cui sono stati addestrati. Ad esempio quando il CFG è troppo alto, il modello forza maggiormente le associazioni che considera più tipiche per un certo prompt. Se quelle associazioni sono distorte, il CFG finisce per amplificarle. Con valori più bassi l’effetto si attenua, ma non scompare, perché la radice del problema resta nei dati di partenza.
 
 ## PROCEDIMENTO
 Il processo di generazione delle immagini è stato gestito tramite Comfy UI, un’interfaccia grafica che permette di controllare e autorizzare tutti i passaggi della pipeline di generazione.
