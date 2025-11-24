@@ -41,8 +41,8 @@ Nonostante il cambiamento tecnologico, l’obiettivo resta quello di trasformare
 
 
 # bibliografia del capitolo
-Francis Galton. (1879). Generic Images.
-Gibson, M. (2002). Born to crime: Cesare Lombroso and the origins of biological criminology.
-Sekula, A. (s.d.). The Body and the Archive·.
-Y Arcas, B. A., Mitchell, M., & Todorov, A. (2023). Physiognomy in the Age of AI. In J. Browne, S. Cave, E. Drage, & K. McInerney (A c. Di), Feminist AI (1a ed., pp. 208–236). Oxford University PressOxford. https://doi.org/10.1093/oso/9780192889898.003.0013
+* Francis Galton. (1879). Generic Images.
+* Gibson, M. (2002). Born to crime: Cesare Lombroso and the origins of biological criminology.
+* Sekula, A. (s.d.). The Body and the Archive·.
+* Y Arcas, B. A., Mitchell, M., & Todorov, A. (2023). Physiognomy in the Age of AI. In J. Browne, S. Cave, E. Drage, & K. McInerney (A c. Di), Feminist AI (1a ed., pp. 208–236). Oxford University PressOxford. https://doi.org/10.1093/oso/9780192889898.003.0013
 
