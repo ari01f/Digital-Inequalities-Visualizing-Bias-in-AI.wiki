@@ -35,9 +35,6 @@ In realtà, il modello riconosceva solo differenze estetiche; come l’angolo de
 <p align="center"> <img src="https://github.com/user-attachments/assets/8e90ef3d-3c63-46ad-9861-84eaab4c066e" width="400"/> <br> <em>The average selfies of lesbian, gay, and straight men and women</em> </p>
 
 
-
-
-
 # Conclusione
-La fotografia e le nuove tecnologie digitali non sono neutre. Dal XIX secolo a oggi, esse sono state utilizzate per osservare e classificare persone, spesso giustificando disuguaglianze sociali, patriarcali o sessuali. Se in passato il controllo avveniva attraverso ritratti, misurazioni antropometriche e composite, oggi avviene tramite AI e algoritmi, con l’aggiunta della scala e della velocità del digitale. Seppure si tratti di tecnologie comunque differenti, l'obiettivo del loro utilizzo è lo stesso, ovvero voler trasformare il viso in un dato e il soggetto in un oggetto classificabile (Y Arcas et al., 2023).
-Come scrive Y. Arcas: «AI is a general-purpose technology that can be used to automate many tasks, including ones that should not be undertaken in the first place» (p. 233). Questo mette in evidenza come i rischi principali non derivino dall’AI in sé, ma dall’uso ideologico e non critico della tecnologia nella società.
+La fotografia statistica e gli strumenti digitali di analisi computazionale non sono mai stati neutri. Dal XIX secolo a oggi, sono stati impiegati per osservare e classificare le persone, spesso rafforzando disuguaglianze sociali e di genere. Un tempo questo avveniva attraverso misurazioni antropometriche e ritratti; oggi invece gli algoritmi e modelli addestrati svolgono lo stesso ruolo, operando su scala e velocità impensabili fino a pochi decenni fa.
+Nonostante il cambiamento tecnologico, l’obiettivo resta quello di trasformare i volti in dati, e il soggetto in un oggetto classificabile. Come osserva Arcas, «AI is a general-purpose technology that can be used to automate many tasks, including ones that should not be undertaken in the first place» (p. 233).
