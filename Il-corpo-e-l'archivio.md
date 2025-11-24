@@ -38,3 +38,11 @@ In realtà, il modello riconosceva solo differenze estetiche; come l’angolo de
 # Conclusione
 La fotografia statistica e gli strumenti digitali di analisi computazionale non sono mai stati neutri. Dal XIX secolo a oggi, sono stati impiegati per osservare e classificare le persone, spesso rafforzando disuguaglianze sociali e di genere. Un tempo questo avveniva attraverso misurazioni antropometriche e ritratti; oggi invece gli algoritmi e modelli addestrati svolgono lo stesso ruolo, operando su scala e velocità impensabili fino a pochi decenni fa.
 Nonostante il cambiamento tecnologico, l’obiettivo resta quello di trasformare i volti in dati, e il soggetto in un oggetto classificabile. Come osserva Arcas, «AI is a general-purpose technology that can be used to automate many tasks, including ones that should not be undertaken in the first place» (p. 233).
+
+
+# bibliografia del capitolo
+Francis Galton. (1879). Generic Images.
+Gibson, M. (2002). Born to crime: Cesare Lombroso and the origins of biological criminology.
+Sekula, A. (s.d.). The Body and the Archive·.
+Y Arcas, B. A., Mitchell, M., & Todorov, A. (2023). Physiognomy in the Age of AI. In J. Browne, S. Cave, E. Drage, & K. McInerney (A c. Di), Feminist AI (1a ed., pp. 208–236). Oxford University PressOxford. https://doi.org/10.1093/oso/9780192889898.003.0013
+
