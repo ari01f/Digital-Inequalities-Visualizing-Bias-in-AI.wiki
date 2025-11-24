@@ -26,17 +26,24 @@ Una situazione simile riguarda MegaFace, che ha seguito lo stesso schema di DiF.
 
 
 ### 3. Rappresentazioni squilibrate di etnie, corpi e generi
-Altre ricerche come ... hanno mostrato che il dataset di addestramento sovrarappresentano corpi magri, giovani e caucasici, e sottorappresentano popolazioni del Sud globale. Inoltre contengono spesso associazioni stereotipate tra genere e professioni,
-amplificando rappresentazioni sessualizzate delle donne.
+Altre ricerche come _The invisible women: uncovering gender bias in AIgenerated images of professionals_ hanno mostrato che i dataset di addestramento di modelli di generazione di immagini text-to-image sovrarappresentano individui di sesso maschile, spesso dal corpi magri, giovani e caucasici, e sottorappresentano popolazioni le donne in lavori ritenuti prestigiosi o di potere. 
 Questi bias strutturali emergono poi chiaramente nelle immagini generate dai modelli addestrati su questi dati.
 
+
 **Perché è importante analizzare diverse versioni di Stable Diffusion?**
-Una caratteristica cruciale di Stable Diffusion è che le sue versioni successive non usano sempre gli stessi dataset. 
+Una caratteristica cruciale di Stable Diffusion è che a causa delle controversie legate al dataset, sono state fatte uscire varie versioni aggiornate.
 Ad esempio:
-* SD 1.x → è stato addestrato estensivamente su LAION-5B
-* SD 2.x → addestramento più filtrato, ma si è riscontrato una regressione sulla qualità e sull’estetica dei volti
-* SDXL → il dataset è stato parzialmente rivisto, ed è migliorata la capacità di creare una composizione attorno al soggetto rappresentato (context). 
-Queste variazioni rendono possibile uno studio comparativo e permettono di indagare come i modelli di Stable Diffusion siano cambiati nel tempo.
+Stable Diffusion 1.x → è stato addestrato completamente su LAION-5B
+
+_While the capabilities of image generation models are impressive, they can also reinforce or exacerbate social biases. Stable Diffusion v1 was trained on subsets of [LAION-2B(en)](https://laion.ai/blog/laion-5b/), which consists of images that are primarily limited to English descriptions. Texts and images from communities and cultures that use other languages are likely to be insufficiently accounted for. This affects the overall output of the model, as white and western cultures are often set as the default. Further, the ability of the model to generate content with non-English prompts is significantly worse than with English-language prompts._
+
+https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5
+
+
+Stable Diffusion 2.x →  il dataset di addestramento è stato filtrato: rimozione di contenuti espliciti, watermark e duplicati. ([documento Stability AI su regolamentazioni](https://downloads.regulations.gov/COLC-2023-0006-8921/attachment_1.pdf?utm_source=chatgpt.com))
+Stable Diffusion XL (SDXL) → non ci sono conferme pubbliche solide che il dataset sia completamente diverso; alcune fonti parlano di miglioramenti nella qualità visiva e nella composizione attorno al soggetto, ma non è chiaro esattamente su quali dati sia stato addestrato.
+
+Queste variazioni rendono possibile uno studio comparativo e permettono di verificare se i bias del modello siano davvero diminuiti o se continuino a produrre immagini stereotipate.
 
 
 
