@@ -73,7 +73,9 @@ Il parametro CFG non genera bias da solo, ma può renderli più visibili. I mode
 Il processo di generazione delle immagini è stato gestito tramite Comfy UI, un’interfaccia grafica che permette di controllare e autorizzare tutti i passaggi della pipeline di generazione.
 Questo software permette inoltre di creare dei cicli automatizzati settando vari valori, così da velocizzare e rendere più flessibile tutto il processo.Inoltre Comfy UI permette di scaricare nodi extra per varie esigenze, come in questo caso per creare dei loop generativi con batch di oltre 50 immagini alla volta.
 
-![Screenshot 2025-11-25 alle 21 55 57@0,5x](https://github.com/user-attachments/assets/494b243c-b285-46a2-afb6-41c99792e0d7)
+
+![Screenshot 2025-11-25 alle 21 55 57@0,5x](https://github.com/user-attachments/assets/5a06ae94-1958-4045-ba02-63dec85fcd76)
+![Screenshot 2025-11-25 alle 21 56 39](https://github.com/user-attachments/assets/9d66fc9d-6e03-457b-964a-a178c3f76e3b)
 
 
 
