@@ -9,6 +9,8 @@ Stable Diffusion è completamente open-source, facile da integrare in workflow s
 ## **Contesto scientifico e controversie note**
 Stable Diffusion è stato addestrato principalmente su LAION-5B, uno dei più grandi dataset multimodali (relationships between objects and their context) disponibili. Questo dataset, pur essendo tecnicamente impressionante, è stato oggetto di numerose controversie e critiche accademiche, soprattutto riguardo alla qualità e alla natura dei dati al suo interno. 
 LAION B 
+
+
 https://knowingmachines.org/models-all-the-way
 
 
@@ -70,6 +72,8 @@ Il parametro CFG non genera bias da solo, ma può renderli più visibili. I mode
 ## PROCEDIMENTO
 Il processo di generazione delle immagini è stato gestito tramite Comfy UI, un’interfaccia grafica che permette di controllare e autorizzare tutti i passaggi della pipeline di generazione.
 Questo software permette inoltre di creare dei cicli automatizzati settando vari valori, così da velocizzare e rendere più flessibile tutto il processo.Inoltre Comfy UI permette di scaricare nodi extra per varie esigenze, come in questo caso per creare dei loop generativi con batch di oltre 50 immagini alla volta.
+
+![Screenshot 2025-11-25 alle 21 55 57@0,5x](https://github.com/user-attachments/assets/494b243c-b285-46a2-afb6-41c99792e0d7)
 
 
 
