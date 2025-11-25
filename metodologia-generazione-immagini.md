@@ -76,6 +76,7 @@ Questo software permette inoltre di creare dei cicli automatizzati settando vari
 
 ![Screenshot 2025-11-25 alle 21 55 57@0,5x](https://github.com/user-attachments/assets/5a06ae94-1958-4045-ba02-63dec85fcd76)
 ![Screenshot 2025-11-25 alle 21 56 39](https://github.com/user-attachments/assets/9d66fc9d-6e03-457b-964a-a178c3f76e3b)
+<img width="512" height="512" alt="composites" src="https://github.com/user-attachments/assets/50eee29b-6060-47c1-b441-bd444e31d231" />
 
 
 
