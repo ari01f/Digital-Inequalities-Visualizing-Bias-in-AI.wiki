@@ -42,7 +42,7 @@ _While the capabilities of image generation models are impressive, they can also
 https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5
 
 
-Stable Diffusion 2.x →  il dataset di addestramento è stato filtrato: rimozione di contenuti espliciti, watermark e duplicati. ([documento Stability AI su regolamentazioni](https://downloads.regulations.gov/COLC-2023-0006-8921/attachment_1.pdf?utm_source=chatgpt.com))
+Stable Diffusion 2.x →  il dataset di addestramento è stato filtrato: rimozione di contenuti espliciti, watermark e duplicati.
 Stable Diffusion XL (SDXL) → non ci sono conferme pubbliche solide che il dataset sia completamente diverso; alcune fonti parlano di miglioramenti nella qualità visiva e nella composizione attorno al soggetto, ma non è chiaro esattamente su quali dati sia stato addestrato.
 
 Queste variazioni rendono possibile uno studio comparativo e permettono di verificare se i bias del modello siano davvero diminuiti o se continuino a produrre immagini stereotipate.
@@ -50,9 +50,7 @@ Queste variazioni rendono possibile uno studio comparativo e permettono di verif
 
 
 # Processo
-**inizio processo 2/11**
 
-**Premessa**
 
 Questa ricerca intende analizzare:
 * se è presente una vera differenza fra le versioni principalmente addestrate con LAION-B e quelle più recenti, indagando come variano i bias in relazione a genere, etnia e classe sociale.
