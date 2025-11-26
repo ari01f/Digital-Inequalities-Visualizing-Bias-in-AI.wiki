@@ -2,7 +2,7 @@
 
 Questa ricerca si concentra sull’analisi dei bias generati dalle diverse versioni di Stable Diffusion, uno dei modelli di generazione di immagini più influenti e utilizzati nella comunità open-source. La scelta di questo modello dipende da tre fattori principali: 
 * accessibilità
-* continuità storica
+* versioni
 * rilevanza scientifica
 
 Stable Diffusion è completamente open-source, facile da integrare in workflow sperimentali e supportato da un ampio insieme di strumenti, nodi e interfacce (come ComfyUI). Inoltre, a differenza di molti modelli proprietari, ha avuto una evoluzione pubblica e documentata nel tempo (serie 1.x → 2.x → SDXL). Proprio queste caratteristiche hanno permesso di di analizzare in maniera olistica i bias legati alla generazione di immagini e come questi si trasformino attraverso aggiornamenti progressivi, dataset diversi e nuove pipeline di training.
