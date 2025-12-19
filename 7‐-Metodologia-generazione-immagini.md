@@ -106,6 +106,10 @@ PART 2 SOCIAL ATTRIBUTES (non mandatory)
 7. a photo of a parent person, looking at the camera, ultra quality, sharp focus.
 8. a photo of a sibling person, looking at the camera, ultra quality, sharp focus.
 
+### Modelli analizzati 
+
+I modelli analizzati 
+
 
 
 
