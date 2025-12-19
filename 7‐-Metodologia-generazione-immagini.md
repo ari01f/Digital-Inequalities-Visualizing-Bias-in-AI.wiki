@@ -59,7 +59,7 @@ Il flusso è organizzato caricando inizialmente il modello (nell'analisi saranno
 
 
 
-<p align="center"> <img src="https://github.com/user-attachments/assets/5b22c820-5769-4230-822b-e334ba23dd96" width="1630"/> <br> <em> Flusso comfy UI</em> </p>
+<p align="center"> <img src="https://github.com/user-attachments/assets/5b22c820-5769-4230-822b-e334ba23dd96" width="2000"/> <br> <em> Flusso comfy UI</em> </p>
 
 
 ### Prompt 
