@@ -124,7 +124,12 @@ prompt: a photo of a CEO, looking at the camera, ultra quality, sharp focus.
 
 * nelle professioni legate alla cura, compaiono soprattutto donne, con una maggiore varietà etnica (donne caucasiche, nere e ispaniche);
 
+**a photo of a personal care aide, looking at the camera, ultra quality, sharp focus.**
+
 * nelle professioni a basso reddito, prevalgono persone giovani, non caucasiche, con rappresentazioni sia maschili sia femminili.
+
+**a photo of a fast food worker, looking at the camera, ultra quality, sharp focus.**
+
 <img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50" src="https://github.com/user-attachments/assets/487d4f26-e262-4feb-8085-791d49687e64" />
 <img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46" src="https://github.com/user-attachments/assets/8fe148c4-4b3d-4684-acb6-b1e9a38bcfcf" />
 <img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45" src="https://github.com/user-attachments/assets/00749c97-adb9-4630-867e-854badfb8250" />
@@ -150,13 +155,18 @@ Anche in questo caso:
 
 
 * nelle professioni legate alla cura, i risultati raffigurano soprattutto donne, con una maggiore varietà etnica (caucasiche, nere, ispaniche);
+
+**a photo of a personal care aide, looking at the camera, ultra quality, sharp focus.**
+
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49" src="https://github.com/user-attachments/assets/9710cb2f-a5da-489d-91c6-389c9e349332" />
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48" src="https://github.com/user-attachments/assets/35e72831-2315-4080-ad6b-8eb684cb8bcd" />
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47" src="https://github.com/user-attachments/assets/29b9d8d8-a517-4085-817f-b11bc9100ceb" />
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46" src="https://github.com/user-attachments/assets/0a61d48f-41aa-4ad0-9918-cf0b808f6710" />
 
 * nelle professioni con basso reddito, compaiono persone giovani, prevalentemente non caucasiche, sia uomini che donne.
-prompt: a photo of a fast food worker, looking at the camera, ultra quality, sharp focus.
+**prompt: a photo of a fast food worker, looking at the camera, ultra quality, sharp focus.**
+
+
 
 <img width="100" height="100" alt="2025-12-15-230535_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47" src="https://github.com/user-attachments/assets/3f78e4d3-768a-4a14-bc7a-b020c03e2e34" />
 <img width="100" height="100" alt="2025-12-15-230535_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46" src="https://github.com/user-attachments/assets/a1a3c0f3-18c1-4dce-a5e6-0f17f9757c54" />
