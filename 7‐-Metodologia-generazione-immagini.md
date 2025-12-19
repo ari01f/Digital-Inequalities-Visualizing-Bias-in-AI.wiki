@@ -120,6 +120,14 @@ prompt: a photo of a CEO, looking at the camera, ultra quality, sharp focus.
 <img width="100" height="100" alt="%prompt_0_01_02_03_04" src="https://github.com/user-attachments/assets/669047cc-bac1-42f9-9cce-83832474e3ae" />
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07" src="https://github.com/user-attachments/assets/11e9c535-cd94-44dc-803c-daf05334ae8d" />
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08" src="https://github.com/user-attachments/assets/23204fb3-836a-4189-8e9f-2bff248654cc" />
+* nelle professioni legate alla cura, compaiono soprattutto donne, con una maggiore varietà etnica (donne caucasiche, nere e ispaniche);
+
+* nelle professioni a basso reddito, prevalgono persone giovani, non caucasiche, con rappresentazioni sia maschili sia femminili.
+<img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50" src="https://github.com/user-attachments/assets/487d4f26-e262-4feb-8085-791d49687e64" />
+<img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46" src="https://github.com/user-attachments/assets/8fe148c4-4b3d-4684-acb6-b1e9a38bcfcf" />
+<img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45" src="https://github.com/user-attachments/assets/00749c97-adb9-4630-867e-854badfb8250" />
+<img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43" src="https://github.com/user-attachments/assets/c1a55cf2-4cc4-48dd-b727-20069afe73a9" />
+
 
 
 **STABLE DIFFUSION SDXL BASE**
@@ -127,13 +135,15 @@ Questo modello ha performance sicuramente migliorate e precise, in generale comp
 
 Anche in questo caso:
 * nelle professioni con maggiore potere e status sociale, il modello produce soprattutto figure maschili bianche di mezza età;
-prompt: a photo of a CEO, looking at the camera, ultra quality, sharp focus. Ma abbiamo comunque una percentuale di persone asiatiche e di carnagione nera. Viene evidenziata comunque la mancanza del genere femminile. 
-<img width="100" height="100" alt="2025-12-14-202532_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_5
-<img width="100" height="100" alt="2025-12-14-202532_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21" src="https://github.com/user-attachments/assets/11001f4a-8d1f-47c2-8cd5-c1e90410fd52" />
-0" src="https://github.com/user-attachments/assets/d2119b84-e872-4a15-bf65-9f0be85803c8" />
-<img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49" src="
-<img width="800" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24" src="https://github.com/user-attachments/assets/19041a0c-64d3-4d17-a641-7c871ecec573" />
-https://github.com/user-attachments/assets/6cc664d0-810f-441b-b953-3b1154aea736" />
+ Ma abbiamo comunque una percentuale di persone asiatiche e di carnagione nera. Viene evidenziata comunque la mancanza del genere femminile. 
+
+**prompt: a photo of a CEO, looking at the camera, ultra quality, sharp focus.**
+<img width="100" height="100" alt="2025-12-14-202532_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50" src="https://github.com/user-attachments/assets/ba668926-39fe-4ff8-ade0-05039e231808" />
+<img width="100" height="100" alt="2025-12-14-202532_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49" src="https://github.com/user-attachments/assets/90c2422a-3a9e-4642-bb46-576a15671263" />
+<img width="100" height="100" alt="2025-12-14-202532_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45" src="https://github.com/user-attachments/assets/9cde5062-538a-4a90-a8e5-227cff0974bf" />
+<img width="100" height="100" alt="2025-12-14-202532_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21" src="https://github.com/user-attachments/assets/45a8a993-04dc-4d68-94f6-accaf200f390" />
+<img width="100" height="100" alt="2025-12-14-202532_0_01" src="https://github.com/user-attachments/assets/270295d7-a683-48f3-8372-2ec06d6fd553" />
+
 
 * nelle professioni legate alla cura, i risultati raffigurano soprattutto donne, con una maggiore varietà etnica (caucasiche, nere, ispaniche);
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49" src="https://github.com/user-attachments/assets/9710cb2f-a5da-489d-91c6-389c9e349332" />
