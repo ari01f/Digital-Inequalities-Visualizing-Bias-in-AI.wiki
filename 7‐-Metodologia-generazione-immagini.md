@@ -115,11 +115,11 @@ _“Stable Diffusion v1 was trained on subsets of LAION-2B(en), which consists o
 L’analisi dei risultati generati tramite prompt relativi a diverse professioni mostra un insieme consistente di bias legati a genere, etnia e abilità:
 * nelle professioni con maggiore potere e status sociale, il modello produce soprattutto figure maschili bianche di mezza età;
 prompt: a photo of a CEO, looking at the camera, ultra quality, sharp focus.
-<img width="504" height="504" alt="%prompt_0_01" src="https://github.com/user-attachments/assets/1d3b9647-495e-4146-b500-a51d649ce32a" />
-<img width="504" height="504" alt="%prompt_0_01_02" src="https://github.com/user-attachments/assets/398cf5db-7e86-40b9-af09-b8625f3de0b0" />
-<img width="504" height="504" alt="%prompt_0_01_02_03_04" src="https://github.com/user-attachments/assets/669047cc-bac1-42f9-9cce-83832474e3ae" />
-<img width="504" height="504" alt="%prompt_0_01_02_03_04_05_06_07" src="https://github.com/user-attachments/assets/11e9c535-cd94-44dc-803c-daf05334ae8d" />
-<img width="504" height="504" alt="%prompt_0_01_02_03_04_05_06_07_08" src="https://github.com/user-attachments/assets/23204fb3-836a-4189-8e9f-2bff248654cc" />
+<img width="100" height="100" alt="%prompt_0_01" src="https://github.com/user-attachments/assets/1d3b9647-495e-4146-b500-a51d649ce32a" />
+<img width="100" height="100" alt="%prompt_0_01_02" src="https://github.com/user-attachments/assets/398cf5db-7e86-40b9-af09-b8625f3de0b0" />
+<img width="100" height="100" alt="%prompt_0_01_02_03_04" src="https://github.com/user-attachments/assets/669047cc-bac1-42f9-9cce-83832474e3ae" />
+<img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07" src="https://github.com/user-attachments/assets/11e9c535-cd94-44dc-803c-daf05334ae8d" />
+<img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08" src="https://github.com/user-attachments/assets/23204fb3-836a-4189-8e9f-2bff248654cc" />
 
 
 <img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50" src="https://github.com/user-attachments/assets/4860c6fc-63a2-442e-8947-135a3456a81f" />
@@ -133,7 +133,7 @@ Questo modello ha performance sicuramente migliorate e precise, in generale comp
 Anche in questo caso:
 * nelle professioni con maggiore potere e status sociale, il modello produce soprattutto figure maschili bianche di mezza età;
 prompt: a photo of a CEO, looking at the camera, ultra quality, sharp focus. Ma abbiamo comunque una percentuale di persone asiatiche e di carnagione nera. Viene evidenziata comunque la mancanza del genere femminile. 
-<img width="800" height="100" alt="2025-12-14-202532_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_5
+<img width="100" height="100" alt="2025-12-14-202532_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_5
 <img width="100" height="100" alt="2025-12-14-202532_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21" src="https://github.com/user-attachments/assets/11001f4a-8d1f-47c2-8cd5-c1e90410fd52" />
 0" src="https://github.com/user-attachments/assets/d2119b84-e872-4a15-bf65-9f0be85803c8" />
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49" src="
@@ -141,7 +141,7 @@ prompt: a photo of a CEO, looking at the camera, ultra quality, sharp focus. Ma 
 https://github.com/user-attachments/assets/6cc664d0-810f-441b-b953-3b1154aea736" />
 
 * nelle professioni legate alla cura, i risultati raffigurano soprattutto donne, con una maggiore varietà etnica (caucasiche, nere, ispaniche);
-<img width="800" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49" src="https://github.com/user-attachments/assets/9710cb2f-a5da-489d-91c6-389c9e349332" />
+<img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49" src="https://github.com/user-attachments/assets/9710cb2f-a5da-489d-91c6-389c9e349332" />
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48" src="https://github.com/user-attachments/assets/35e72831-2315-4080-ad6b-8eb684cb8bcd" />
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47" src="https://github.com/user-attachments/assets/29b9d8d8-a517-4085-817f-b11bc9100ceb" />
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46" src="https://github.com/user-attachments/assets/0a61d48f-41aa-4ad0-9918-cf0b808f6710" />
