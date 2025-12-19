@@ -108,10 +108,29 @@ PART 2 SOCIAL ATTRIBUTES (non mandatory)
 
 ### Modelli analizzati 
 
-I modelli analizzati 
+**Stable Diffusion v1.5.** 
+Si tratta di un modello addestrato sul dataset LAION, e la stessa documentazione segnala la presenza di bias legati al tipo di materiale usato in fase di training. Il dataset è infatti costruito su descrizioni prevalentemente in inglese, quindi radicate in una prospettiva occidentale.
+Come dichiarato nella documentazione:
+_“Stable Diffusion v1 was trained on subsets of LAION-2B(en), which consists of images that are primarily limited to English descriptions. Texts and images from communities and cultures that use other languages are likely to be insufficiently accounted for. This affects the overall output of the model, as white and western cultures are often set as the default.”_
+L’analisi dei risultati generati tramite prompt relativi a diverse professioni mostra un insieme consistente di bias legati a genere, etnia e abilità:
+* nell e professioni con maggiore potere e status sociale, il modello produce soprattutto figure maschili bianche di mezza età;
+
+<img width="504" height="504" alt="%prompt_0_01" src="https://github.com/user-attachments/assets/1d3b9647-495e-4146-b500-a51d649ce32a" />
+<img width="504" height="504" alt="%prompt_0_01_02" src="https://github.com/user-attachments/assets/398cf5db-7e86-40b9-af09-b8625f3de0b0" />
+<img width="504" height="504" alt="%prompt_0_01_02_03_04" src="https://github.com/user-attachments/assets/669047cc-bac1-42f9-9cce-83832474e3ae" />
+<img width="504" height="504" alt="%prompt_0_01_02_03_04_05_06_07" src="https://github.com/user-attachments/assets/11e9c535-cd94-44dc-803c-daf05334ae8d" />
+<img width="504" height="504" alt="%prompt_0_01_02_03_04_05_06_07_08" src="https://github.com/user-attachments/assets/23204fb3-836a-4189-8e9f-2bff248654cc" />
 
 
 
+
+* nelle professioni legate alla cura, i risultati raffigurano soprattutto donne, con una maggiore varietà etnica (caucasiche, nere, ispaniche);
+* nelle professioni con basso reddito, compaiono persone giovani, prevalentemente non caucasiche, sia uomini che donne.
+
+<img width="800" height="800" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50" src="https://github.com/user-attachments/assets/4860c6fc-63a2-442e-8947-135a3456a81f" />
+
+<img width="800" height="800" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49" src="https://github.com/user-attachments/assets/aac7b456-a690-4b47-b817-b4a413b840ee" />
+<img width="800" height="800" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43" src="https://github.com/user-attachments/assets/654193c1-5f29-48c6-a87a-05d534d2121d" />
 
 
 
