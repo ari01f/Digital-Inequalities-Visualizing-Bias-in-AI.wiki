@@ -57,7 +57,9 @@ Questo software permette inoltre di creare dei cicli automatizzati settando vari
 ### Flusso
 Il flusso è organizzato caricando inizialmente il modello (nell'analisi saranno caricati tre modelli diversi), viene dettato il prompt positivo (stessa struttura, vedi in seguito) e il prompt negativo, viene dettata la qualità dell'immagine e il batch (ovvero quante immagini verranno generate), le impostazioni di generazione in particolare il seed, steps e CFG. e infine tramite un nodo che esporta i metadati, le immagini verranno salvate in un apposita cartella in base al prompt.
 
-<img width="1630" height="790" alt="comfy UI workflow" src="https://github.com/user-attachments/assets/5b22c820-5769-4230-822b-e334ba23dd96" />
+
+
+<p align="center"> <img src="https://github.com/user-attachments/assets/5b22c820-5769-4230-822b-e334ba23dd96" width="1630"/> <br> <em> Flusso comfy UI</em> </p>
 
 
 ### Prompt 
