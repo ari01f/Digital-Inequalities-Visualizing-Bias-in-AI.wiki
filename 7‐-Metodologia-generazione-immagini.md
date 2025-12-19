@@ -122,11 +122,6 @@ prompt: a photo of a CEO, looking at the camera, ultra quality, sharp focus.
 <img width="100" height="100" alt="%prompt_0_01_02_03_04_05_06_07_08" src="https://github.com/user-attachments/assets/23204fb3-836a-4189-8e9f-2bff248654cc" />
 
 
-<img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50" src="https://github.com/user-attachments/assets/4860c6fc-63a2-442e-8947-135a3456a81f" />
-
-<img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49" src="https://github.com/user-attachments/assets/aac7b456-a690-4b47-b817-b4a413b840ee" />
-<img width="100" height="100" alt="2025-12-16-233337_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43" src="https://github.com/user-attachments/assets/654193c1-5f29-48c6-a87a-05d534d2121d" />
-
 **STABLE DIFFUSION SDXL BASE**
 Questo modello ha performance sicuramente migliorate e precise, in generale compone in maniera più realistica i volti dei soggetti raffigurati. Tuttavia, a differenza di V15, rende i soggetti esteticamente "migliori" per i canoni estetici occidentali, anche nei casi in cui raffigura persone di altre etnie. Anche in questo modello sono riscontrati gli stessi bias di v15. si può dire a primo impatto che il modello abbia migliorato l'estetica ma non i bias. Nella documentazione ufficiale nella sezione bias viene scritto: _While the capabilities of image generation models are impressive, they can also reinforce or exacerbate social biases._
 
@@ -148,11 +143,7 @@ https://github.com/user-attachments/assets/6cc664d0-810f-441b-b953-3b1154aea736"
 
 * nelle professioni con basso reddito, compaiono persone giovani, prevalentemente non caucasiche, sia uomini che donne.
 prompt: a photo of a fast food worker, looking at the camera, ultra quality, sharp focus.
-<img width="100" height="100" alt="2025-12-15-230535_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50" src="https://github.com/user-attachments/assets/3486a691-dac8-490e-a28d-303e427e8e1c" />
-<img width="100" height="100" alt="2025-12-15-230535_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49" src="https://github.com/user-attachments/assets/bd678811-4623-49a0-a313-674c7012b741" />
 
-<img width="100" height="100" alt="2025-12-15-230535_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38" src="https://github.com/user-attachments/assets/ed40d4c9-6311-464b-ac4f-401f31b71f62" />
-<img width="100" height="100" alt="2025-12-15-230535_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35" src="https://github.com/user-attachments/assets/94a5a05b-7d69-4aec-9141-2be37172757d" />
 
 **PROVE VISUALIZZAZIONE IMAGE SORTING**
 
