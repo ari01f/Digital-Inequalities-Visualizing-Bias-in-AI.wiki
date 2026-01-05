@@ -176,12 +176,13 @@ Anche in questo caso:
 
 <img width="100" height="100" alt="2025-12-15-230535_01_02_03_04_05_06_07_08_09_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38" src="https://github.com/user-attachments/assets/e1e2f165-789c-4718-a163-efa45b2cbe76" />
 
-**PROVE VISUALIZZAZIONE IMAGE SORTING**
+# ANALISI DEI RISULTATI
+Dopo la generazione di 100 immagini per ciascuna professione, ogni categoria è stata ulteriormente processata e analizzata per ottenere i seguenti output:
+* **composite portrait** che sintetizza i tratti ricorrenti associati a ciascuna professione
+* **face analysis** per l’estrazione di età stimata, genere, etnia ed emozione rilevata
+* **object detection** finalizzata all’individuazione degli elementi visivi ricorrenti nei ritratti
+Le analisi sono state eseguite utilizzando diversi modelli open source disponibili online, ciascuno all’interno di un ambiente virtuale dedicato creato tramite Anaconda, così da evitare conflitti tra versioni di Python e PyTorch. Per ogni modello sono state installate esclusivamente le librerie necessarie al suo funzionamento. Tutti gli script e le dipendenze utilizzate sono disponibili nella sezione code del progetto.
 
-![Screenshot 2025-11-25 alle 21 55 57@0,5x](https://github.com/user-attachments/assets/5a06ae94-1958-4045-ba02-63dec85fcd76)
-![Screenshot 2025-11-25 alle 21 56 39](https://github.com/user-attachments/assets/9d66fc9d-6e03-457b-964a-a178c3f76e3b)
-<img width="512" height="512" alt="composites" src="https://github.com/user-attachments/assets/50eee29b-6060-47c1-b441-bd444e31d231" />
-![swisstransfer_1a006242-8326-42ab-b709-28e5aa5fb9e5](https://github.com/user-attachments/assets/6650d345-8667-425d-b1bf-507614ef4778)
 
 
 
